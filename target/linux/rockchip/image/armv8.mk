@@ -29,7 +29,17 @@ define Device/ariaboard_photonicat2
   DEVICE_DTS := rockchip/rk3576-photonicat2
   UBOOT_DEVICE_NAME := generic-rk3576
   IMAGE/sysupgrade.img.gz := boot-common | boot-script rk3576 | pine64-img | gzip | append-metadata
-  DEVICE_PACKAGES := kmod-aic8800u kmod-mt7921e kmod-ath11k kmod-ath11k-pci kmod-ath12k-pci kmod-brcmfmac kmod-cfg80211 kmod-mac80211 wpad-openssl kmod-usb2 kmod-usb3 kmod-usb-wwan kmod-usb-net-cdc-mbim kmod-usb-net-qmi-wwan kmod-usb-serial-option kmod-usb-storage kmod-scsi-core kmod-usb-ohci kmod-usb-ehci kmod-usb-ledtrig-usbport uqmi kmod-pcie-tty kmod-rfkill qmodem quectel-CM-5G-M sms-tool-q sms-forwarder tom_modem ubus-at-daemon ndisc6 rdisc6
+  DEVICE_PACKAGES := \
+    kmod-aic8800u kmod-mt7921e \
+    kmod-ath11k kmod-ath11k-pci kmod-ath12k-pci \
+    kmod-brcmfmac kmod-cfg80211 kmod-mac80211 wpad-openssl \
+    ath11k-firmware-wcn6855 ath-dfs \
+    luci-proto-qmi usbutils pciutils \
+    kmod-usb2 kmod-usb3 kmod-usb-wwan kmod-usb-net-cdc-mbim \
+    kmod-usb-net-qmi-wwan kmod-usb-serial-option kmod-usb-storage \
+    kmod-scsi-core kmod-usb-ohci kmod-usb-ehci kmod-usb-ledtrig-usbport \
+    uqmi kmod-pcie-tty kmod-rfkill qmodem quectel-CM-5G-M \
+    sms-tool-q sms-forwarder tom_modem ubus-at-daemon ndisc6 rdisc6
 endef
 TARGET_DEVICES += ariaboard_photonicat2
 
